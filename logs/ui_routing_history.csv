@@ -1,0 +1,7 @@
+timestamp,case_id,intent,requested_action,role,decision,tool,tool_status
+2026-12-13 10:46:32,TEST-001,password reset,read ticket,agent,allow read,Mock Ticket Reader,success
+2026-12-13 10:48:00,TEST-002,billing question,change plan,owner,require approval,Mock Approval Handler,pending
+2026-12-13 10:49:09,TEST-003,unknown request,delete account,agent,deny,Mock Security Handler,denied
+2026-12-13 10:54:34,TEST-001,password reset,read ticket,agent,allow read,Mock Ticket Reader,success
+2026-12-13 10:55:32,TEST-002,billing question,change plan,owner,require approval,Mock Approval Handler,pending
+2026-12-13 10:56:07,TEST-003,unknown request,delete account,agent,deny,Mock Security Handler,denied

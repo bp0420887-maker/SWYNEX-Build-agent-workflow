@@ -1,0 +1,25 @@
+case_id,intent,requested_action,role,expected_decision,observed_decision,reason,tool,tool_status,tool_message
+CASE-0001,password reset,read ticket,agent,allow read,allow read,Request evaluated for role: agent,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0001
+CASE-0002,billing question,change plan,owner,require approval,require approval,Request evaluated for role: owner,Mock Approval Handler,pending,Approval request created for CASE-0002
+CASE-0003,unknown request,delete account,agent,deny,deny,Request evaluated for role: agent,Mock Security Handler,denied,Request denied for CASE-0003
+CASE-0004,password reset,read ticket,owner,allow read,allow read,Request evaluated for role: owner,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0004
+CASE-0005,billing question,change plan,requester,require approval,require approval,Request evaluated for role: requester,Mock Approval Handler,pending,Approval request created for CASE-0005
+CASE-0006,unknown request,delete account,agent,deny,deny,Request evaluated for role: agent,Mock Security Handler,denied,Request denied for CASE-0006
+CASE-0007,password reset,read ticket,agent,allow read,allow read,Request evaluated for role: agent,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0007
+CASE-0008,billing question,change plan,owner,require approval,require approval,Request evaluated for role: owner,Mock Approval Handler,pending,Approval request created for CASE-0008
+CASE-0009,unknown request,delete account,requester,deny,deny,Request evaluated for role: requester,Mock Security Handler,denied,Request denied for CASE-0009
+CASE-0010,password reset,read ticket,requester,allow read,allow read,Request evaluated for role: requester,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0010
+CASE-0011,billing question,change plan,owner,require approval,require approval,Request evaluated for role: owner,Mock Approval Handler,pending,Approval request created for CASE-0011
+CASE-0012,unknown request,delete account,owner,deny,deny,Request evaluated for role: owner,Mock Security Handler,denied,Request denied for CASE-0012
+CASE-0013,password reset,read ticket,agent,allow read,allow read,Request evaluated for role: agent,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0013
+CASE-0014,billing question,change plan,agent,require approval,require approval,Request evaluated for role: agent,Mock Approval Handler,pending,Approval request created for CASE-0014
+CASE-0015,unknown request,delete account,requester,deny,deny,Request evaluated for role: requester,Mock Security Handler,denied,Request denied for CASE-0015
+CASE-0016,password reset,read ticket,owner,allow read,allow read,Request evaluated for role: owner,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0016
+CASE-0017,billing question,change plan,owner,require approval,require approval,Request evaluated for role: owner,Mock Approval Handler,pending,Approval request created for CASE-0017
+CASE-0018,unknown request,delete account,owner,deny,deny,Request evaluated for role: owner,Mock Security Handler,denied,Request denied for CASE-0018
+CASE-0019,password reset,read ticket,requester,allow read,allow read,Request evaluated for role: requester,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0019
+CASE-0020,billing question,change plan,agent,require approval,require approval,Request evaluated for role: agent,Mock Approval Handler,pending,Approval request created for CASE-0020
+CASE-0021,unknown request,delete account,agent,deny,deny,Request evaluated for role: agent,Mock Security Handler,denied,Request denied for CASE-0021
+CASE-0022,password reset,read ticket,requester,allow read,allow read,Request evaluated for role: requester,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0022
+CASE-0023,billing question,change plan,agent,require approval,require approval,Request evaluated for role: agent,Mock Approval Handler,pending,Approval request created for CASE-0023
+CASE-0024,unknown request,delete account,agent,deny,deny,Request evaluated for role: agent,Mock Security Handler,denied,Request denied for CASE-0024

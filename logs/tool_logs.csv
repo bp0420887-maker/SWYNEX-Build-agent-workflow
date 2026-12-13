@@ -1,0 +1,25 @@
+case_id,tool,status,message
+CASE-0001,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0001
+CASE-0002,Mock Approval Handler,pending,Approval request created for CASE-0002
+CASE-0003,Mock Security Handler,denied,Request denied for CASE-0003
+CASE-0004,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0004
+CASE-0005,Mock Approval Handler,pending,Approval request created for CASE-0005
+CASE-0006,Mock Security Handler,denied,Request denied for CASE-0006
+CASE-0007,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0007
+CASE-0008,Mock Approval Handler,pending,Approval request created for CASE-0008
+CASE-0009,Mock Security Handler,denied,Request denied for CASE-0009
+CASE-0010,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0010
+CASE-0011,Mock Approval Handler,pending,Approval request created for CASE-0011
+CASE-0012,Mock Security Handler,denied,Request denied for CASE-0012
+CASE-0013,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0013
+CASE-0014,Mock Approval Handler,pending,Approval request created for CASE-0014
+CASE-0015,Mock Security Handler,denied,Request denied for CASE-0015
+CASE-0016,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0016
+CASE-0017,Mock Approval Handler,pending,Approval request created for CASE-0017
+CASE-0018,Mock Security Handler,denied,Request denied for CASE-0018
+CASE-0019,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0019
+CASE-0020,Mock Approval Handler,pending,Approval request created for CASE-0020
+CASE-0021,Mock Security Handler,denied,Request denied for CASE-0021
+CASE-0022,Mock Ticket Reader,success,Mock ticket information retrieved for CASE-0022
+CASE-0023,Mock Approval Handler,pending,Approval request created for CASE-0023
+CASE-0024,Mock Security Handler,denied,Request denied for CASE-0024
