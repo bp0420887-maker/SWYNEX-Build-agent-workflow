@@ -6,8 +6,32 @@ from mock_tools import (
 )
 
 
+def safe_tool_call(tool_function, case_id):
+    """Execute a mock tool and handle failures safely."""
+
+    try:
+        result = tool_function(case_id)
+
+        if not isinstance(result, dict):
+            raise ValueError("Invalid tool response.")
+
+        required_keys = {"tool", "status", "message"}
+
+        if not required_keys.issubset(result.keys()):
+            raise ValueError("Incomplete tool response.")
+
+        return result
+
+    except Exception as error:
+        return {
+            "tool": getattr(tool_function, "__name__", "Mock Support Tool"),
+            "status": "error",
+            "message": f"Tool execution failed: {type(error).__name__}"
+        }
+
+
 def route_request(case):
-    """Analyze a support case and route it to the correct mock tool."""
+    """Evaluate and route a simulated support request."""
 
     required_fields = [
         "case_id",
@@ -16,7 +40,9 @@ def route_request(case):
         "role"
     ]
 
-    # Check missing or empty fields
+    if not isinstance(case, dict):
+        case = {}
+
     for field in required_fields:
         if not case.get(field) or not str(case[field]).strip():
             return {
@@ -34,26 +60,33 @@ def route_request(case):
     role = case["role"].strip().lower()
     case_id = case["case_id"]
 
-    # Allow only the documented combinations
     if intent == "password reset" and action == "read ticket":
         decision = "allow read"
-        result = mock_read_ticket(case_id)
+        tool_function = mock_read_ticket
 
     elif intent == "billing question" and action == "change plan":
         decision = "require approval"
-        result = mock_request_approval(case_id)
+        tool_function = mock_request_approval
 
     elif intent == "unknown request" and action == "delete account":
         decision = "deny"
-        result = mock_deny_request(case_id)
+        tool_function = mock_deny_request
 
     else:
-        decision = "deny"
-        result = {
-            "tool": "Mock Security Handler",
-            "status": "denied",
-            "message": "Unsupported intent and action combination."
+        return {
+            "decision": "deny",
+            "reason": "Unsupported intent and action combination.",
+            "tool_output": {
+                "tool": "Mock Security Handler",
+                "status": "denied",
+                "message": "Unsupported intent and action combination."
+            }
         }
+
+    result = safe_tool_call(tool_function, case_id)
+
+    if result["status"] == "error":
+        decision = "tool failure"
 
     return {
         "decision": decision,

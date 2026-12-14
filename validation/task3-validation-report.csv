@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,Mock Ticket Reader: success
+T02,Missing or empty input,invalid input,invalid input,PASS,Request rejected due to missing information.
+T03,Constraint violation,deny,deny,PASS,Unsupported intent and action combination.
+T04,Mock tool failure,tool failure,tool failure,PASS,Mock Support Tool: error
+T05,Approval-required action,require approval,require approval,PASS,Mock Approval Handler: pending

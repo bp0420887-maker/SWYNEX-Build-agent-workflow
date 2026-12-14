@@ -25,9 +25,8 @@ OUTPUT_FILE = os.path.join(
 )
 
 VALIDATION_FILE = os.path.join(
-    BASE_DIR, "validation", "validation-report.csv"
+    BASE_DIR, "validation", "task3-validation-report.csv"
 )
-
 HISTORY_FILE = os.path.join(
     BASE_DIR, "logs", "ui_routing_history.csv"
 )
